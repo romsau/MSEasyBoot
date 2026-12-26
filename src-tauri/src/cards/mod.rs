@@ -354,7 +354,7 @@ pub(crate) mod tests {
         }
 
         fn hdiutil(&self, args: &[&str]) {
-            const ATTEMPTS: usize = 3;
+            const ATTEMPTS: usize = 8;
             for attempt in 1..=ATTEMPTS {
                 let output = Command::new("/usr/bin/hdiutil")
                     .args(args)
@@ -365,7 +365,7 @@ pub(crate) mod tests {
                     return;
                 }
                 assert!(attempt < ATTEMPTS, "{output:?}");
-                thread::sleep(Duration::from_secs(1));
+                thread::sleep(Duration::from_secs(5));
             }
         }
 
