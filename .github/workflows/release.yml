@@ -10,6 +10,8 @@ permissions:
 jobs:
   tests:
     uses: $/.github/workflows/tests.yml
+    with:
+      systems: '["windows-latest"]'
 
   release:
     needs: tests
