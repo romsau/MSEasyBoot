@@ -1,0 +1,10 @@
+Icons "external link" and "settings": Lucide, ISC License
+https://github.com/lucide-icons/lucide/blob/main/LICENSE
+
+GitHub mark: Octicons, MIT License
+https://github.com/primer/octicons/blob/main/LICENSE
+
+Base styles adapted from Tailwind CSS Preflight, MIT License
+https://github.com/tailwindlabs/tailwindcss/blob/main/LICENSE
+
+Font Manrope: SIL Open Font License 1.1, see fonts/OFL.txt

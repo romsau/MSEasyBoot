@@ -1,0 +1,29 @@
+svg.icon {
+  display: inline-block;
+  width: 16px;
+  height: 16px;
+  flex: none;
+  fill: none;
+  stroke: currentcolor;
+  stroke-width: 1.5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+svg.icon--small {
+  width: 14px;
+  height: 14px;
+}
+
+.gradient-stop-1 {
+  stop-color: var(--gradient-stop-1);
+}
+.gradient-stop-2 {
+  stop-color: var(--gradient-stop-2);
+}
+.gradient-stop-3 {
+  stop-color: var(--gradient-stop-3);
+}
+
+.icon-definitions {
+  position: absolute;
+}

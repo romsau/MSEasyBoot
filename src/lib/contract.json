@@ -1,0 +1,39 @@
+{
+  "errorCodes": [
+    "cancelled",
+    "busy",
+    "unknownSystem",
+    "network",
+    "corruptDownload",
+    "badArchive",
+    "cardGone",
+    "cardRejected",
+    "cardLocked",
+    "cardFull",
+    "computerFull",
+    "accessDenied",
+    "verifyFailed",
+    "interrupted",
+    "computer",
+    "cardFailure"
+  ],
+  "missingReasons": ["network", "corruptDownload", "badArchive"],
+  "phases": ["preparing", "downloading", "copying", "finishing"],
+  "modes": ["menu", "direct", "none"],
+  "systems": ["melodee", "mpc600s", "sampqol"],
+  "commands": {
+    "check_releases": [],
+    "detect_firmware": [],
+    "list_cards": [],
+    "eject_card": ["cardId"],
+    "read_card": ["cardId"],
+    "format_card": ["cardId"],
+    "install": ["cardId", "systems", "removed", "onProgress"],
+    "cancel_install": [],
+    "discard_downloads": [],
+    "check_update": [],
+    "download_update": ["onProgress"],
+    "restart_to_update": []
+  },
+  "outcome": ["installed", "missing", "mode"]
+}

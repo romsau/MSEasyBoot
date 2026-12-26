@@ -1,0 +1,9 @@
+#!/bin/sh
+if ! npx prettier --check . || ! cargo fmt --manifest-path src-tauri/Cargo.toml --check; then
+  echo "Commit arrêté : lancez « npm run format », puis ajoutez les corrections avec « git add »." >&2
+  exit 1
+fi
+if ! npx eslint . --max-warnings 0; then
+  echo "Commit arrêté : corrigez les erreurs signalées par ESLint." >&2
+  exit 1
+fi

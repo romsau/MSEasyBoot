@@ -1,0 +1,4 @@
+paths:
+  .github/workflows/release.yml:
+    ignore:
+      - 'reusable workflow call "\$/\.github/workflows/tests\.yml" at "uses" is not following the format'

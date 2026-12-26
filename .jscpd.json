@@ -1,0 +1,7 @@
+{
+  "path": ["src", "src-tauri/src"],
+  "minTokens": 60,
+  "threshold": 1,
+  "reporters": ["console"],
+  "ignore": ["**/i18n/**"]
+}

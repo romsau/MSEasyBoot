@@ -1,0 +1,12 @@
+.gradient-ring::after {
+  position: absolute;
+  inset: 0;
+  padding: 1.5px;
+  border-radius: inherit;
+  background: var(--gradient-brand) 0 0 / 230% 100%;
+  animation: var(--gradient-animation);
+  pointer-events: none;
+  mask:
+    linear-gradient(var(--mask-ink) 0 0) content-box exclude,
+    linear-gradient(var(--mask-ink) 0 0);
+}

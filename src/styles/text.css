@@ -1,0 +1,22 @@
+.muted {
+  color: var(--muted);
+}
+.numeric {
+  font-variant-numeric: tabular-nums;
+}
+.choice-label {
+  font-weight: 500;
+}
+.secondary-text {
+  color: var(--muted);
+  font-size: 13px;
+  text-wrap: pretty;
+}
+
+.gradient-text {
+  color: transparent;
+  background: var(--gradient-brand) 0 0 / 270% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  animation: var(--gradient-animation);
+}
