@@ -22,7 +22,7 @@ use windows_sys::Win32::{
         WindowsProgramming::DRIVE_REMOVABLE,
     },
     UI::{
-        Shell::{SEE_MASK_NOCLOSEPROCESS, SHELLEXECUTEINFOW, ShellExecuteExW},
+        Shell::{SEE_MASK_FLAG_NO_UI, SEE_MASK_NOCLOSEPROCESS, SHELLEXECUTEINFOW, ShellExecuteExW},
         WindowsAndMessaging::SW_HIDE,
     },
 };
@@ -276,7 +276,7 @@ fn run_as(verb: &str, program: &Path, arguments: &str, limit: Duration) -> io::R
     let parameters = to_wide_string(Path::new(arguments));
     let mut execution = SHELLEXECUTEINFOW {
         cbSize: as_windows_length(size_of::<SHELLEXECUTEINFOW>()),
-        fMask: SEE_MASK_NOCLOSEPROCESS,
+        fMask: SEE_MASK_NOCLOSEPROCESS | SEE_MASK_FLAG_NO_UI,
         lpVerb: verb.as_ptr(),
         lpFile: file.as_ptr(),
         lpParameters: parameters.as_ptr(),

@@ -26,6 +26,15 @@ async function checkNothingOutside(page: Page) {
   expect(outside, "rien ne dépasse de la fenêtre").toEqual([]);
 }
 
+async function waitForAnimations(page: Page) {
+  await page.evaluate(async () => {
+    const endingAnimations = document
+      .getAnimations()
+      .filter((animation) => animation.effect?.getComputedTiming().endTime !== Infinity);
+    await Promise.allSettled(endingAnimations.map((animation) => animation.finished));
+  });
+}
+
 async function checkScreen(page: Page, name: string) {
   await page.evaluate(() => document.fonts.ready);
   await expect(page).toHaveScreenshot(`${name}.png`, {
@@ -34,6 +43,7 @@ async function checkScreen(page: Page, name: string) {
   });
   await checkNothingOutside(page);
 
+  await waitForAnimations(page);
   const { violations } = await new AxeBuilder({ page }).analyze();
   const problems = violations.map(({ id, nodes }) => `${id} : ${nodes[0]?.html ?? ""}`);
   expect.soft(problems, "accessibilité").toEqual([]);
