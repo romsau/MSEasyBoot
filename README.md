@@ -6,6 +6,8 @@
 
 Install alternative operating systems on a microSD card for the Akai MPC Sample, without handling any files. For macOS 13.3 or later and Windows.
 
+**[Download for Mac or Windows](https://mseasyboot.web.app/)**
+
 <p>
   <img src="docs/readme/en/card.png" width="49%" alt="MSEasyBoot">
   <img src="docs/readme/en/systems.png" width="49%" alt="MSEasyBoot">

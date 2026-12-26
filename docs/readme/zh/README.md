@@ -6,6 +6,8 @@
 
 在 microSD 卡上为 Akai MPC Sample 安装其他系统，无需手动处理文件。支持 macOS 13.3 及更高版本和 Windows。
 
+**[下载 Mac 版或 Windows 版](https://mseasyboot.web.app/zh/)**
+
 <p>
   <img src="card.png" width="49%" alt="MSEasyBoot">
   <img src="systems.png" width="49%" alt="MSEasyBoot">

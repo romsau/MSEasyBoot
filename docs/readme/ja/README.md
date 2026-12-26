@@ -6,6 +6,8 @@
 
 Akai MPC Sample用のmicroSDカードに、ファイル操作なしで別のOSをインストールします。macOS 13.3以降とWindowsに対応しています。
 
+**[Mac版・Windows版をダウンロード](https://mseasyboot.web.app/ja/)**
+
 <p>
   <img src="card.png" width="49%" alt="MSEasyBoot">
   <img src="systems.png" width="49%" alt="MSEasyBoot">

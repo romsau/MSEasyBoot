@@ -6,6 +6,8 @@
 
 파일을 직접 다루지 않고 Akai MPC Sample용 microSD 카드에 다른 OS를 설치합니다. macOS 13.3 이상과 Windows를 지원합니다.
 
+**[Mac 또는 Windows용 다운로드](https://mseasyboot.web.app/ko/)**
+
 <p>
   <img src="card.png" width="49%" alt="MSEasyBoot">
   <img src="systems.png" width="49%" alt="MSEasyBoot">

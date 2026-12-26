@@ -6,6 +6,8 @@
 
 Akai MPC Sample için bir microSD karta, dosyalarla uğraşmadan alternatif sistemler kurar. macOS 13.3 veya sonrası ve Windows için.
 
+**[Mac veya Windows için indir](https://mseasyboot.web.app/tr/)**
+
 <p>
   <img src="card.png" width="49%" alt="MSEasyBoot">
   <img src="systems.png" width="49%" alt="MSEasyBoot">
