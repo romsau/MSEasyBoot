@@ -16,6 +16,7 @@
     "lint": "prettier --check . && eslint . --max-warnings 0 && stylelint \"src/**/*.css\" --max-warnings 0 && knip && jscpd && node scripts/check-versions.js",
     "lint:rust": "node scripts/check-rust-comments.js && cargo fmt --manifest-path src-tauri/Cargo.toml --check && cargo machete src-tauri && cargo clippy --manifest-path src-tauri/Cargo.toml --all-targets --locked -- -D warnings && node scripts/check-windows.js",
     "check": "npm run build && npm run lint && npm run test:coverage && npm run test:visual && npm run lint:rust && npm run test:rust && npm run audit",
+    "downloads": "node scripts/downloads.js",
     "release:updates": "node scripts/release-updates.js",
     "prepare": "git config core.hooksPath .githooks || exit 0",
     "test:visual": "playwright test",
